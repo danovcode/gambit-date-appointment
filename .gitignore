@@ -1,0 +1,29 @@
+# config.js is meant to be committed: it only holds the public Supabase URL and
+# publishable key, and the hosted site needs it. Never put a secret key in it.
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Hosting and tools
+.vercel/
+.supabase/
+supabase/.temp/
+supabase/.branches/
+node_modules/
+*.log
+
+# Private notes: invite links, database exports
+*.local.*
+private/
+*.dump
+*.csv
+
+# Editor and system files
+.vscode/
+.idea/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+desktop.ini

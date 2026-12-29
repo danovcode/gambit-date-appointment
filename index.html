@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pick a card</title>
+<meta name="description" content="Pick a card for the place you choose.">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;700&family=Grenze:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="landing">
+  <a class="ghost to-gallery" id="galleryLink" href="#gallery">Our gallery</a>
+  <div class="stage" id="stage">
+    <img class="scene" src="assets/scene.jpg" width="736" height="1137" alt="A man in a long coat holding out a glowing playing card while more cards float above him">
+    <div id="deck"></div>
+    <img class="thumb" src="assets/thumb.png" alt="">
+  </div>
+  <div class="intro">
+    <h1><span>Pick a card</span> for the place you choose</h1>
+    <p class="hint" id="hint"></p>
+    <div class="saved" id="saved" hidden>
+      <p id="savedText"></p>
+      <button type="button" class="ghost" id="savedOpen">See your card</button>
+    </div>
+  </div>
+</main>
+
+<main class="gallery" id="gallery" hidden>
+  <img class="g-art" src="assets/gallery.jpg" alt="The same man in profile, looking down at a glowing card in his hand while hearts, clubs and diamonds burst out of it">
+  <div class="g-body">
+    <a class="back" id="gBack" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-7 7 7 7M7 12h13"/></svg><span id="gBackText">Main menu</span></a>
+    <header id="gHead">
+      <h1>Our gallery</h1>
+      <p class="g-sub" id="gSub"></p>
+    </header>
+    <section class="g-list" id="gList" aria-label="Saved cards"></section>
+    <section class="g-detail" id="gDetail" hidden></section>
+  </div>
+</main>
+
+<dialog id="viewer" aria-label="Photo">
+  <img id="vImg" alt="">
+  <button type="button" class="close" id="vClose" aria-label="Close photo">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+  </button>
+  <div class="v-bar">
+    <button type="button" class="ghost" id="vPrev">Previous</button>
+    <p id="vStatus" role="status"></p>
+    <button type="button" class="ghost" id="vNext">Next</button>
+  </div>
+  <button type="button" class="ghost" id="vDelete">Delete photo</button>
+</dialog>
+
+<dialog id="modal" aria-labelledby="modalTitle">
+  <div class="veil" id="veil"></div>
+  <canvas id="aura" aria-hidden="true"></canvas>
+  <div class="flyer" id="flyer"></div>
+  <button type="button" class="close" id="close" aria-label="Close card">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+  </button>
+</dialog>
+
+<script src="config.js"></script>
+<script src="places.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="gallery.js"></script>
+</body>
+</html>
